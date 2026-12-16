@@ -1,0 +1,53 @@
+/* styles for Know Your Rights Pakistan project */
+
+body {
+    background-color: #e8dcc5;
+    color: #102d45;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+h1, h2, h3 {
+    color: #173b59;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+header {
+    background-color: #102d45;
+    color: #ffffff;
+    text-align: center;
+}
+
+nav {
+    background-color: #173b59;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 16px;
+}
+
+main {
+    background-color: #ffffff;
+}
+
+footer {
+    background-color: #102d45;
+    color: #ffffff;
+    text-align: center;
+}
+
+a {
+    color: #173b59;
+}
+
+th {
+    background-color: #173b59;
+    color: #ffffff;
+}
+
+td {
+    background-color: #e8dcc5;
+}
